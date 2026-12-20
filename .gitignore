@@ -230,3 +230,7 @@ dist/
 main.spec
 
 historico_mensal.json
+# Banco de desenvolvimento e arquivos locais
+.pgdata/
+.env
+relatorio_mensal.json
